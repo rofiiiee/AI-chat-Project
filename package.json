@@ -1,0 +1,26 @@
+{
+  "name": "chat-gpt-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:frontend": "cd Front-end && npm run dev",
+    "start:backend": "cd Back-end && npm run dev",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ahmed-ElKashif/Chat-GPT-Demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ahmed-ElKashif/Chat-GPT-Demo/issues"
+  },
+  "homepage": "https://github.com/Ahmed-ElKashif/Chat-GPT-Demo#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
